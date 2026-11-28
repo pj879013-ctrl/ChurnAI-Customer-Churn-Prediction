@@ -1,6 +1,11 @@
 # ChurnAI – Customer Churn & Retention Risk Prediction
 
 An AI/ML-powered customer churn classification application built using Python, Scikit-learn and Streamlit.
+## 🚀 Live Demo
+
+🌐 **[Open ChurnAI – Live Application](https://churnai-customer-churn-prediction-pfk8za3ky78t22fvzktapp7.streamlit.app/)**
+
+Try the interactive dashboard, individual customer predictions, batch predictions and model insights.
 
 ## Project Overview
 
