@@ -1,0 +1,6 @@
+{
+    "selected_threshold": 0.13,
+    "selection_metric": "F2 Score",
+    "selection_dataset": "Validation",
+    "calibration_method": "Sigmoid"
+}

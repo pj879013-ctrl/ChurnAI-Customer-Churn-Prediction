@@ -1,0 +1,12 @@
+{
+    "model": "Calibrated Gradient Boosting",
+    "calibration_method": "Sigmoid",
+    "threshold": 0.13,
+    "accuracy": 0.663197729422895,
+    "precision": 0.43500866551126516,
+    "recall": 0.8932384341637011,
+    "f1_score": 0.585081585081585,
+    "roc_auc": 0.8397613457093591,
+    "pr_auc": 0.6664735251509941,
+    "brier_score": 0.13739611603240356
+}

@@ -1,0 +1,5 @@
+{
+    "selected_threshold": 0.26,
+    "selection_metric": "F2 Score",
+    "selection_dataset": "Validation"
+}
